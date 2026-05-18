@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mimos do Coração — Buquês, box personalizadas e flores que encantam. Entrega rápida em Luanda. Personalize seu mimo agora!" />
+  <meta name="theme-color" content="#FF1B44" />
+  <title>Mimos do Coração — Buquês e Box Personalizadas | Entrega em Luanda</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <!-- Topbar promocional + countdown -->
+    <div class="topbar">
+      <span>🔥 <strong>Promoção relâmpago:</strong> Até 30% OFF</span>
+      <span id="countdown-text">expira em <span id="countdown">--:--:--</span></span>
+      <span>🚚 Entrega grátis em Luanda</span>
+    </div>
+
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <span class="logo__icon">🌹</span>
+        <span class="logo__text">Mimos do Coração</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#categorias">Categorias</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#buques">Buquês</a>
+        <a href="#casamento">Casamento</a>
+        <a href="#assinaturas">Assinaturas</a>
+        <a href="#box">Box</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="#contato" class="btn btn--primary btn--sm header__cta">Comprar Agora</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <span class="hero__eyebrow">✨ Flores e mimos que encantam</span>
+      <h1 class="hero__title">
+        Buquês que Expressam
+        <span>o seu Amor</span>
+      </h1>
+      <p class="hero__subtitle">Especialistas em Buquês e Box Personalizadas em Luanda</p>
+      <p class="hero__desc">
+        Cada flor é escolhida com carinho. Cada mimo é pensado para emocionar.
+        Crie momentos inesquecíveis hoje mesmo — entrega em até 24h.
+      </p>
+      <div class="hero__actions">
+        <a href="#promocoes" class="btn btn--urgency">🔥 Aproveitar Promoção</a>
+        <a href="#categorias" class="btn btn--secondary">Ver Categorias</a>
+      </div>
+      <div class="hero__trust">
+        <span>⭐ 4.9/5 • +500 clientes felizes</span>
+        <span>🚚 Entrega em 24h</span>
+        <span>💳 Pagamento seguro</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORIAS ============ -->
+  <section class="section section--white" id="categorias">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">Navegue pelas Categorias</span>
+        <h2 class="section__title">Encontre o mimo perfeito</h2>
+        <p class="section__desc">Cada categoria foi pensada para um momento especial. Escolha e personalize.</p>
+      </header>
+
+      <div class="grid grid--3">
+        <a href="#buques" class="cat-card">
+          <span class="cat-card__icon">💐</span>
+          <h3>Buquês Elegantes</h3>
+          <p>Rosas, girassóis, lírios e flores exóticas premium para todas as ocasiões.</p>
+        </a>
+        <a href="#decoracoes" class="cat-card">
+          <span class="cat-card__icon">🌸</span>
+          <h3>Orquídeas</h3>
+          <p>Elegância e beleza duradoura para presentear ou decorar.</p>
+        </a>
+        <a href="#box" class="cat-card">
+          <span class="cat-card__icon">🎁</span>
+          <h3>Box Personalizadas</h3>
+          <p>Caixas temáticas com flores, chocolates, velas e surpresas.</p>
+        </a>
+        <a href="#casamento" class="cat-card">
+          <span class="cat-card__icon">👰</span>
+          <h3>Noivas & Casamento</h3>
+          <p>Buquês de casamento e decoração para o seu grande dia.</p>
+        </a>
+        <a href="#decoracoes" class="cat-card">
+          <span class="cat-card__icon">🌺</span>
+          <h3>Flores Especiais</h3>
+          <p>Arranjos exclusivos para eventos, celebrações e ambientes.</p>
+        </a>
+        <a href="#promocoes" class="cat-card">
+          <span class="cat-card__icon">🧺</span>
+          <h3>Cestas Café</h3>
+          <p>Cestas gourmet com flores, chocolates e café premium.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROMOÇÕES ============ -->
+  <section class="section section--cream" id="promocoes">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">🔥 :: Promoções !!</span>
+        <h2 class="section__title">Ofertas que vão acabar</h2>
+        <p class="section__desc">Aproveite enquanto há tempo. Estoque limitado.</p>
+      </header>
+
+      <div class="grid grid--3">
+
+        <!-- Card 1 -->
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges">
+              <span class="badge badge--promo">-20%</span>
+              <span class="badge badge--urgency">🔥 Últimas 3!</span>
+            </div>
+            <div class="product__image" style="background: linear-gradient(135deg, #FF6B7A, #8B1538);">
+              <span class="product__emoji">🧸💐</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (87)</span>
+            </div>
+            <h3 class="product__title">Cesta Urso e Guloseimas</h3>
+            <p class="product__desc">Ursinho de pelúcia, chocolates belgas e decoração floral. Surpreenda quem você ama.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 7.800</span>
+              <span class="product__price-old">Kz 9.750</span>
+              <span class="product__discount">-20%</span>
+            </div>
+            <span class="product__urgency">⏰ Últimas 3 unidades</span>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges">
+              <span class="badge badge--promo">PROMOÇÃO</span>
+            </div>
+            <div class="product__image" style="background: linear-gradient(135deg, #FF1B44, #C41E3A);">
+              <span class="product__emoji">🌹🎈</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.8 (132)</span>
+            </div>
+            <h3 class="product__title">Buquê Rosa e Balão</h3>
+            <p class="product__desc">Três rosas vermelhas com balão personalizado. Simples, elegante e cheio de significado.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 5.160</span>
+              <span class="product__price-old">Kz 6.450</span>
+              <span class="product__discount">-20%</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges">
+              <span class="badge badge--promo">-15%</span>
+            </div>
+            <div class="product__image" style="background: linear-gradient(135deg, #E31B5C, #5C0E25);">
+              <span class="product__emoji">🕯️🌹</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>5.0 (54)</span>
+            </div>
+            <h3 class="product__title">Cesta Especial Romance</h3>
+            <p class="product__desc">Flores, chocolates premium, velas aromáticas e mensagem de amor personalizada.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 7.560</span>
+              <span class="product__price-old">Kz 8.890</span>
+              <span class="product__discount">-15%</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section__cta">
+        <a href="#contato" class="btn btn--secondary">Ver mais promoções</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUQUÊS ============ -->
+  <section class="section section--white" id="buques">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Buquês !!</span>
+        <h2 class="section__title">Buquês para todos os momentos</h2>
+        <p class="section__desc">Selecionados a dedo, sempre frescos, embalados com cuidado.</p>
+      </header>
+
+      <div class="grid grid--4">
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #FF6B7A, #C41E3A);">
+              <span class="product__emoji">🌹🎈</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.8 (132)</span>
+            </div>
+            <h3 class="product__title">Buquê Três Rosas e Balão</h3>
+            <p class="product__desc">Três lindas rosas vermelhas com balão personalizado.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 5.160</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges"><span class="badge badge--promo">+ vendido</span></div>
+            <div class="product__image" style="background: linear-gradient(135deg, #FFB3C1, #E08A93);">
+              <span class="product__emoji">💐</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (210)</span>
+            </div>
+            <h3 class="product__title">Mini Buquê</h3>
+            <p class="product__desc">Compacto e encantador. Perfeito para o dia a dia.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 3.196</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #FFE3E8, #B95A6E);">
+              <span class="product__emoji">🌹🌷</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (76)</span>
+            </div>
+            <h3 class="product__title">Buquê Rosas e Lírio</h3>
+            <p class="product__desc">Rosas vermelhas e lírios brancos. Elegância e beleza.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 9.400</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #B95A6E, #5C0E25);">
+              <span class="product__emoji">🍷🌹</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.8 (43)</span>
+            </div>
+            <h3 class="product__title">Vinho Floral</h3>
+            <p class="product__desc">Buquê com taça de vinho tinto premium. Amor e bom gosto.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 5.160</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section__cta">
+        <a href="#contato" class="btn btn--secondary">Ver mais buquês</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASAMENTO ============ -->
+  <section class="section section--cream" id="casamento">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Casamento !!</span>
+        <h2 class="section__title">Para o seu grande dia</h2>
+        <p class="section__desc">Realizamos sonhos com criatividade, elegância e total dedicação.</p>
+      </header>
+
+      <div class="grid grid--4">
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges"><span class="badge badge--social">⭐ Premium</span></div>
+            <div class="product__image" style="background: linear-gradient(135deg, #FFF1F3, #B95A6E);">
+              <span class="product__emoji">👰💐</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>5.0 (38)</span>
+            </div>
+            <h3 class="product__title">Buquê Casamento Clássico</h3>
+            <p class="product__desc">Rosas, lírios e flores de estação. Perfeito para o grande dia.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 13.960</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Reservar</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #F5E6D3, #C2A5AD);">
+              <span class="product__emoji">🤍🌷</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (29)</span>
+            </div>
+            <h3 class="product__title">Buquê Minimalista</h3>
+            <p class="product__desc">Design moderno e elegante para noivas que amam o sofisticado.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 8.800</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Reservar</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #FFE3E8, #B86578);">
+              <span class="product__emoji">🌹🤍</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>5.0 (24)</span>
+            </div>
+            <h3 class="product__title">Lírio e Rosas</h3>
+            <p class="product__desc">Rosas vermelhas e lírios brancos. Amor e pureza.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 11.560</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Reservar</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #FFFFFF, #D6C5CC);">
+              <span class="product__emoji">🤍🌷</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (31)</span>
+            </div>
+            <h3 class="product__title">Lírio Branco</h3>
+            <p class="product__desc">Pureza e elegância em cada pétala. Arranjo exclusivo.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 10.760</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Reservar</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="section__cta">
+        <a href="#contato" class="btn btn--secondary">Ver mais buquês de noiva</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ASSINATURAS ============ -->
+  <section class="section section--white" id="assinaturas">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Assinaturas !!</span>
+        <h2 class="section__title">Flores frescas, sempre com você</h2>
+        <p class="section__desc">Receba mimos automaticamente em casa. Cancele quando quiser.</p>
+      </header>
+
+      <div class="grid grid--3">
+
+        <article class="plan">
+          <h3 class="plan__title">Semanal</h3>
+          <p class="plan__sub">Buquê fresco toda semana</p>
+          <div class="plan__price">Kz 4.760 <small>/sem</small></div>
+          <p class="plan__period">Cobrado semanalmente</p>
+          <ul class="plan__features">
+            <li>Buquê novo toda semana</li>
+            <li>Rosas, girassóis e flores da estação</li>
+            <li>Entrega no seu endereço</li>
+            <li>Cancele quando quiser</li>
+          </ul>
+          <a href="#contato" class="btn btn--primary btn--block">Assinar Agora</a>
+        </article>
+
+        <article class="plan plan--featured">
+          <span class="plan__badge badge badge--urgency">⭐ Mais popular</span>
+          <h3 class="plan__title">Mensal</h3>
+          <p class="plan__sub">Surpresa floral exclusiva</p>
+          <div class="plan__price">Kz 11.560 <small>/mês</small></div>
+          <p class="plan__period">Cobrado mensalmente</p>
+          <ul class="plan__features">
+            <li>Tema novo todo mês</li>
+            <li>Buquês surpresa + box temáticas</li>
+            <li>Entrega prioritária</li>
+            <li>Brinde exclusivo</li>
+            <li>Cancele quando quiser</li>
+          </ul>
+          <a href="#contato" class="btn btn--urgency btn--block">🔥 Assinar Agora</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__title">Noiva</h3>
+          <p class="plan__sub">Decoração até o grande dia</p>
+          <div class="plan__price">Kz 15.960 <small>/pacote</small></div>
+          <p class="plan__period">Pacote completo</p>
+          <ul class="plan__features">
+            <li>Acompanhamento completo</li>
+            <li>Flores frescas até o altar</li>
+            <li>Suporte personalizado</li>
+            <li>Decoração de cerimônia</li>
+          </ul>
+          <a href="#contato" class="btn btn--primary btn--block">Reservar</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DECORAÇÕES ============ -->
+  <section class="section section--cream" id="decoracoes">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Decorações !!</span>
+        <h2 class="section__title">Ambientes que encantam</h2>
+        <p class="section__desc">
+          Transformamos espaços em jardins encantados. Eventos, casas, escritórios — tornamos cada lugar mais bonito.
+        </p>
+      </header>
+
+      <div class="grid grid--4 gallery">
+        <div class="gallery__item" style="background: linear-gradient(135deg, #FF6B7A, #8B1538);"><span>🌸</span></div>
+        <div class="gallery__item" style="background: linear-gradient(135deg, #FFE3E8, #C97582);"><span>💐</span></div>
+        <div class="gallery__item" style="background: linear-gradient(135deg, #FFD6C4, #B96A52);"><span>🌷</span></div>
+        <div class="gallery__item" style="background: linear-gradient(135deg, #E6D2F0, #7E5A8A);"><span>🌺</span></div>
+      </div>
+
+      <div class="section__cta">
+        <a href="#contato" class="btn btn--secondary">Solicitar orçamento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOX PERSONALIZADAS ============ -->
+  <section class="section section--white" id="box">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Box Personalizadas !!</span>
+        <h2 class="section__title">Caixas que surpreendem</h2>
+        <p class="section__desc">Personalize cada detalhe. Embalagem exclusiva incluída.</p>
+      </header>
+
+      <div class="grid grid--3">
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__badges"><span class="badge badge--social">+ vendido</span></div>
+            <div class="product__image" style="background: linear-gradient(135deg, #FFB3C1, #B9526A);">
+              <span class="product__emoji">💝🌹</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (156)</span>
+            </div>
+            <h3 class="product__title">Box Amor</h3>
+            <p class="product__desc">Flores, chocolates belgas e velas aromáticas. O presente perfeito.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 7.400</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #D8E6F0, #6B8A9E);">
+              <span class="product__emoji">🛁🌸</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.8 (92)</span>
+            </div>
+            <h3 class="product__title">Box Spa</h3>
+            <p class="product__desc">Orquídeas, sabonete artesanal, sais de banho e velas relaxantes.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 8.400</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <div class="product__image" style="background: linear-gradient(135deg, #E8D6B8, #8A6A44);">
+              <span class="product__emoji">☕🍫</span>
+            </div>
+          </div>
+          <div class="product__body">
+            <div class="product__rating">
+              <span class="product__stars">★★★★★</span>
+              <span>4.9 (67)</span>
+            </div>
+            <h3 class="product__title">Box Gourmet</h3>
+            <p class="product__desc">Buquê, chocolates premium, café especial e biscoitos deliciosos.</p>
+            <div class="product__price-wrap">
+              <span class="product__price">Kz 7.800</span>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--block btn--sm product__cta">Comprar Agora</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section__cta">
+        <a href="#contato" class="btn btn--secondary">Ver mais box</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTES FELIZES ============ -->
+  <section class="section section--cream" id="clientes">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">:: Clientes Felizes !!</span>
+        <h2 class="section__title">+500 histórias de amor</h2>
+        <p class="section__desc">Veja o que nossos clientes dizem. Avaliações reais, compras verificadas.</p>
+      </header>
+
+      <div class="grid grid--3">
+
+        <blockquote class="testimonial">
+          <div class="testimonial__rating">★★★★★</div>
+          <p class="testimonial__text">"As flores chegaram fresquíssimas e a embalagem é simplesmente um sonho. Minha mãe chorou de emoção quando recebeu."</p>
+          <div class="testimonial__author">
+            <div>
+              <div class="testimonial__name">Ana Lúcia</div>
+              <div class="testimonial__location">Luanda, AO</div>
+            </div>
+            <span class="testimonial__verified">✓ Verificada</span>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__rating">★★★★★</div>
+          <p class="testimonial__text">"Buquê de casamento dos sonhos! Atendimento impecável e cada detalhe pensado com carinho. Recomendo demais!"</p>
+          <div class="testimonial__author">
+            <div>
+              <div class="testimonial__name">Carla & Bruno</div>
+              <div class="testimonial__location">Casamento 2024</div>
+            </div>
+            <span class="testimonial__verified">✓ Verificada</span>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__rating">★★★★★</div>
+          <p class="testimonial__text">"Assino o plano mensal há 6 meses e cada surpresa é mais linda que a anterior. Vale cada kwanza!"</p>
+          <div class="testimonial__author">
+            <div>
+              <div class="testimonial__name">Joana M.</div>
+              <div class="testimonial__location">Assinante mensal</div>
+            </div>
+            <span class="testimonial__verified">✓ Verificada</span>
+          </div>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POR QUE ESCOLHER ============ -->
+  <section class="section section--white" id="diferenciais">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">Por que escolher</span>
+        <h2 class="section__title">Mimos do Coração</h2>
+      </header>
+
+      <div class="grid grid--6">
+        <div class="feature">
+          <span class="feature__icon">✨</span>
+          <h3 class="feature__title">Frescor diário</h3>
+          <p class="feature__desc">Selecionadas pelos melhores floristas.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">💝</span>
+          <h3 class="feature__title">100% personalizável</h3>
+          <p class="feature__desc">Cada mimo do seu jeito.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🎁</span>
+          <h3 class="feature__title">Embalagem especial</h3>
+          <p class="feature__desc">Cuidado e elegância em cada detalhe.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">📦</span>
+          <h3 class="feature__title">Entrega rápida</h3>
+          <p class="feature__desc">Em até 24h em Luanda.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">💬</span>
+          <h3 class="feature__title">Atendimento VIP</h3>
+          <p class="feature__desc">Equipe pronta para ajudar.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">🌹</span>
+          <h3 class="feature__title">Garantia total</h3>
+          <p class="feature__desc">Satisfação garantida ou seu dinheiro de volta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section section--white" style="padding-top: 0;">
+    <div class="container">
+      <div class="newsletter">
+        <div class="newsletter__content">
+          <h3>🎁 Receba ofertas exclusivas</h3>
+          <p>Cadastre-se e ganhe <strong>10% OFF</strong> na sua primeira compra. Promoções, novidades e mimos antes de todo mundo.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <div class="field" style="flex: 1; margin: 0;">
+            <input type="email" id="newsletterEmail" placeholder="seu@email.com" aria-label="Seu e-mail" required>
+          </div>
+          <button type="submit" class="btn btn--primary">Receber Ofertas</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="section section--cream" id="contato">
+    <div class="container">
+      <header class="section__header">
+        <span class="section__eyebrow">Contato & Orçamentos</span>
+        <h2 class="section__title">Vamos criar algo especial?</h2>
+        <p class="section__desc">Resposta em até 30 minutos no horário comercial.</p>
+      </header>
+
+      <div class="contact">
+        <div class="contact__info">
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon">📍</span>
+              <div><strong>Endereço</strong><p>[Insira seu endereço aqui]</p></div>
+            </li>
+            <li>
+              <span class="contact__icon">📞</span>
+              <div><strong>Telefone</strong><p>[Insira seu telefone]</p></div>
+            </li>
+            <li>
+              <span class="contact__icon">📧</span>
+              <div><strong>E-mail</strong><p>[Insira seu e-mail]</p></div>
+            </li>
+            <li>
+              <span class="contact__icon">📱</span>
+              <div><strong>WhatsApp</strong><p>+244 [seu número]</p></div>
+            </li>
+            <li>
+              <span class="contact__icon">🕐</span>
+              <div><strong>Atendimento</strong><p>Segunda a Sábado, 9h às 18h</p></div>
+            </li>
+          </ul>
+          <p class="contact__note">
+            Quer conhecer nossa loja física? Venha nos visitar — ficaremos felizes em atendê-lo pessoalmente! 🌹
+          </p>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <h3>Solicite seu orçamento</h3>
+
+          <div class="field">
+            <label for="name">Nome <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="Seu nome completo" />
+          </div>
+
+          <div class="field">
+            <label for="phone">WhatsApp / Telefone <span class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" required placeholder="+244 9 XX XXX XXX" />
+          </div>
+
+          <div class="field">
+            <label for="subject">Tipo de mimo</label>
+            <select id="subject" name="subject">
+              <option>Buquê personalizado</option>
+              <option>Box personalizada</option>
+              <option>Casamento</option>
+              <option>Assinatura</option>
+              <option>Decoração de evento</option>
+              <option>Outro</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" placeholder="Descreva o seu mimo perfeito... Para qual ocasião? Aniversário, casamento, surpresa?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--urgency btn--block">🔥 Enviar pedido agora</button>
+          <p class="form-feedback" id="formFeedback" hidden></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <a href="#hero" class="logo">
+            <span class="logo__icon">🌹</span>
+            <span class="logo__text">Mimos do Coração</span>
+          </a>
+          <p>Especialistas em Buquês e Box Personalizadas.<br/>Flores e mimos para o seu amor.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Informações</h4>
+          <ul>
+            <li><a href="#">Frete e Prazo</a></li>
+            <li><a href="#">Termos de uso</a></li>
+            <li><a href="#">Privacidade</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Dúvidas</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#contato">Fale conosco</a></li>
+            <li><a href="#">Acompanhar pedido</a></li>
+            <li><a href="#">Trocas e devoluções</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Atendimento</h4>
+          <p><strong>Segunda a Sábado</strong><br/>9h às 18h</p>
+          <p style="margin-top: 8px;">Resposta em até 30min<br/>no WhatsApp</p>
+        </div>
+      </div>
+
+      <div class="footer__trust">
+        <span>💳 Pagamento Seguro</span>
+        <span>🚚 Entrega Rápida</span>
+        <span>↩️ Garantia de Satisfação</span>
+        <span>⭐ +500 clientes felizes</span>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2024</span> Mimos do Coração. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20mimos." class="whatsapp-float" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">💬</a>
+
+  <!-- Sticky CTA Mobile -->
+  <div class="mobile-sticky">
+    <a href="https://wa.me/?text=Olá!%20Quero%20fazer%20um%20pedido." class="btn btn--ghost" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+    <a href="#contato" class="btn btn--urgency">🔥 Comprar Agora</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
